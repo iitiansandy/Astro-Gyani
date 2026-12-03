@@ -8,7 +8,7 @@ export function ConsultationOptions() {
     <Section id="consultations">
       <SectionHeading
         title="Choose your consultation"
-        description="A consultation is confirmed only after we speak."
+        description="Message +91 70420 72054 on WhatsApp to book. A consultation is confirmed only after we speak."
       />
       <ul className="mt-10 grid gap-4 lg:grid-cols-3">
         {consultationPlans.map((plan) => (

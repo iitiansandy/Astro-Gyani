@@ -17,6 +17,11 @@ export type Interest = (typeof interestOptions)[number]["value"];
 export type ConsultationType = (typeof consultationTypeOptions)[number]["value"];
 export type ConsultationPlanId = "quick" | "detailed" | "offline";
 
+export const bookingWhatsapp = {
+  label: "+91 70420 72054",
+  digits: "917042072054",
+} as const;
+
 export type ConsultationPlan = {
   id: ConsultationPlanId;
   name: string;
@@ -25,6 +30,7 @@ export type ConsultationPlan = {
   price: string;
   cta: string;
   href: string;
+  whatsappMessage: string;
   emphasized?: boolean;
 };
 
@@ -37,6 +43,7 @@ export const consultationPlans: readonly ConsultationPlan[] = [
     price: "₹499",
     cta: "Book Now",
     href: "/consultation?plan=quick#request",
+    whatsappMessage: "Hello, I would like to book a Quick Consultation (30 minutes).",
   },
   {
     id: "detailed",
@@ -47,6 +54,7 @@ export const consultationPlans: readonly ConsultationPlan[] = [
     price: "₹999",
     cta: "Book Now",
     href: "/consultation?plan=detailed#request",
+    whatsappMessage: "Hello, I would like to book a Detailed Consultation (60 minutes).",
     emphasized: true,
   },
   {
@@ -57,6 +65,7 @@ export const consultationPlans: readonly ConsultationPlan[] = [
     price: "₹1,999",
     cta: "Enquire",
     href: "/consultation?plan=offline#request",
+    whatsappMessage: "Hello, I would like to enquire about an offline consultation in Bengaluru.",
   },
 ];
 
